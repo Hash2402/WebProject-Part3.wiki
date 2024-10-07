@@ -54,7 +54,7 @@ json
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::project1-part3/*"
+            "Resource": "arn:aws:s3:::your-bucket-name/*"
         }
     ]
 }
