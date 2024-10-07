@@ -1,4 +1,5 @@
-###  Part 1: Setting Up Your AWS S3 Bucket Using AWS Learner Lab
+
+##Setting Up Your AWS S3 Bucket Using AWS Learner Lab
 ### 1. Login to AWS Learner Lab
 * Access your AWS Learner Lab (provided by your organization/institution).
 * Launch the AWS Console from the Learner Lab dashboard.
