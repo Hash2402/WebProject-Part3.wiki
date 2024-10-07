@@ -67,7 +67,7 @@ json
 ![screenshot here showing where the bucket policy is added and the public access is set.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204633.png)
 
 ### 7. Test Your Website
-* Once static hosting is enabled, AWS will provide a website endpoint URL in this format: http://project1-part3.s3-website-us-east-1.amazonaws.com/index.html
+* Once static hosting is enabled, AWS will provide a website endpoint URL in this format: http://project1part3.s3-website-us-east-1.amazonaws.com/
 * Open the URL in your browser to verify that your website is running successfully.
 ### Screenshot: S3 Website Endpoint URL
 
