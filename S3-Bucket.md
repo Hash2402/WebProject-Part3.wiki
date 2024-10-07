@@ -4,8 +4,8 @@
 * Launch the AWS Console from the Learner Lab dashboard.
 ### 2. Navigate to S3
 * In the AWS Console, use the search bar to look for S3 and click on the service to access the S3 dashboard.
-####Screenshot: AWS S3 Dashboard
-Insert a screenshot here showing the AWS Console with the S3 service selected.
+###Screenshot: AWS S3 Dashboard
+![AWS console with S3 selected](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204115.png)
 
 ### 3. Create a New S3 Bucket
 * Click Create bucket.
@@ -14,16 +14,15 @@ Insert a screenshot here showing the AWS Console with the S3 service selected.
 * Uncheck Block all public access.
 * Confirm the security warning by checking the acknowledgment box.
 * Click Create Bucket.
-####Screenshot: Create New Bucket Form
-Insert a screenshot here showing the form where users set the bucket name, region, and public access settings.
-
+###Screenshot: Create New Bucket Form
+![screenshot here showing the form where users set the bucket name, region, and public access settings.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204453.png)
 ### 4. Upload Website Files
 * Click on your bucket name from the list.
 * Go to the Upload tab.
 * Click Add files and select all your website files (e.g., index.html, styles.css, app.js).
 * Click Upload.
-####Screenshot: Bucket Upload Section
-Insert a screenshot here showing the "Upload" section of your bucket where the files are added.
+###Screenshot: Bucket Upload Section
+![screenshot here showing the "Upload" section of your bucket where the files are added.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204519.png)
 
 ### 5. Enable Static Website Hosting
 * Go to the Properties tab.
@@ -31,8 +30,8 @@ Insert a screenshot here showing the "Upload" section of your bucket where the f
 * Select Use this bucket to host a website.
 * Set the index document to index.html (you can also specify error.html for error pages).
 * Save the changes.
-* Screenshot: Enable Static Website Hosting
-* Insert a screenshot here showing the static website hosting settings and how to specify index.html.
+ ### Screenshot: Enable Static Website Hosting
+![screenshot here showing the static website hosting settings and how to specify index.html.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204558.png)
 
 ### 6. Make Your Files Public
 * Go to the Permissions tab.
@@ -58,12 +57,13 @@ json
 
 * Click Save to apply the policy.
 
-#### Screenshot: Bucket Policy Configuration
-Insert a screenshot here showing where the bucket policy is added and the public access is set.
+### Screenshot: Bucket Policy Configuration
+![screenshot here showing where the bucket policy is added and the public access is set.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204633.png)
 
 ### 7. Test Your Website
 * Once static hosting is enabled, AWS will provide a website endpoint URL in this format: http://your-bucket-name.s3-website-region.amazonaws.com
 * Open the URL in your browser to verify that your website is running successfully.
-* Screenshot: S3 Website Endpoint URL
-Insert a screenshot here showing the website URL and how to access it.
+### Screenshot: S3 Website Endpoint URL
+![screenshot here showing the website URL and how to access it.](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204722.png)
 
+![Final website](https://github.com/Hash2402/WebProject-Part3/blob/master/wiki/Screenshot%202024-10-06%20204733.png)
