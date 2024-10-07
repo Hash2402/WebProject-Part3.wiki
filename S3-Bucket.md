@@ -4,7 +4,7 @@
 * Launch the AWS Console from the Learner Lab dashboard.
 ### 2. Navigate to S3
 * In the AWS Console, use the search bar to look for S3 and click on the service to access the S3 dashboard.
-Screenshot: AWS S3 Dashboard
+####Screenshot: AWS S3 Dashboard
 Insert a screenshot here showing the AWS Console with the S3 service selected.
 
 ### 3. Create a New S3 Bucket
